@@ -24,7 +24,7 @@ fi
 
 # GNU xargs requires -r flag for skip-if-empty behavior
 # BSD xargs does this by default (but doesn't accept -r option)
-if xargs --version 2>&1 | grep -q GNU; then
+if grep -q GNU < <(xargs --version 2>&1); then
   xargs() {
     command xargs -r "$@"
   }
