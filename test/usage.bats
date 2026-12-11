@@ -7,7 +7,8 @@ load test_helper
 
   assert_failure
   assert_output - <<OUT
-Usage: nodenv default-packages list
+Usage:
+       nodenv default-packages list
        nodenv default-packages install [ --all | <version>...]
        nodenv default-packages files
 OUT
