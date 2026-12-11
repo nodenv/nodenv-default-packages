@@ -5,9 +5,9 @@
 # Install default packages on a specific version or all installed versions.
 #
 # Usage:
-#   nodenv default-packages list
-#   nodenv default-packages install [ --all | <version>...]
-#   nodenv default-packages files
+#         nodenv default-packages list
+#         nodenv default-packages install [ --all | <version>...]
+#         nodenv default-packages files
 #
 
 set -eo pipefail
