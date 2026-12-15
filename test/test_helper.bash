@@ -3,6 +3,7 @@ BATS_TMPDIR="$BATS_TEST_DIRNAME/tmp"
 load ../node_modules/bats-assert/load
 load ../node_modules/bats-support/load
 load ../node_modules/bats-mock/stub
+export BATS_MOCK_BINDIR # for test/bin/nodenv-install's npm
 
 setup() {
   # common nodenv setup
